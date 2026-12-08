@@ -3,7 +3,7 @@ description: >-
   A practical study guide for founders preparing for YC and accelerator
   interviews, and for early VC diligence.
 baseurl: "/founders-interview-guide"
-url: "https://cliffweng.github.io"
+url: "https://cliffweng.com"
 
 remote_theme: just-the-docs/just-the-docs
 
@@ -36,6 +36,11 @@ defaults:
       path: ""
     values:
       lang: en
+      image:
+        path: /assets/og-image.png
+        alt: Founders Interview Guide
+        width: 1200
+        height: 630
   - scope:
       path: "topics"
     values:
@@ -44,11 +49,21 @@ defaults:
       path: "zh"
     values:
       lang: zh-TW
+      image:
+        path: /assets/og-image.png
+        alt: 創辦人面試指南
+        width: 1200
+        height: 630
   - scope:
       path: "zh/topics"
     values:
       lang: zh-TW
       permalink: /zh/topics/:basename/
+      image:
+        path: /assets/og-image.png
+        alt: 創辦人面試指南
+        width: 1200
+        height: 630
 
 aux_links:
   "View on GitHub":

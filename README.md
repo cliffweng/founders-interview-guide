@@ -4,7 +4,7 @@ A practical study guide for founders preparing for YC and other accelerator inte
 
 **Live site:** https://cliffweng.com/founders-interview-guide/
 
-GitHub Pages publishes the same site at https://cliffweng.github.io/founders-interview-guide/ once Pages is enabled. Do not add a `CNAME`. `cliffweng.com` already serves the sibling guides, and this repo stays on the path above.
+`https://cliffweng.github.io/founders-interview-guide/` returns 301 to that URL. `_config.yml` sets `url` to `https://cliffweng.com` so the canonical, Open Graph, and hreflang tags use the host that serves the site. Do not add a `CNAME`. `cliffweng.com` already serves the sibling guides, and this repo stays on the path above.
 
 ## Languages
 
@@ -70,8 +70,8 @@ These are the product locks this guide was built against — echoed here so futu
 - **Learning + interview prep in one page**: each topic pairs core concepts with interview questions.
 - **Badges**: 🎯 Interview frequent / Interview occasional / Background, in the README and on every topic.
 - **Real links only**: every YouTube link was checked to exist before it was added. No invented video IDs.
-- **Static site, GitHub Pages, Just the Docs**: `remote_theme: just-the-docs/just-the-docs`. `baseurl: "/founders-interview-guide"`. `url: "https://cliffweng.github.io"`. Mermaid 10.1.0. No backend, no auth, no quizzes, no progress tracking.
-- **Sites**: https://cliffweng.com/founders-interview-guide/ and https://cliffweng.github.io/founders-interview-guide/. No `CNAME` in this repo. `cliffweng.com` stays with the sibling guides.
+- **Static site, GitHub Pages, Just the Docs**: `remote_theme: just-the-docs/just-the-docs`. `baseurl: "/founders-interview-guide"`. `url: "https://cliffweng.com"`. Mermaid 10.1.0. No backend, no auth, no quizzes, no progress tracking.
+- **Sites**: https://cliffweng.com/founders-interview-guide/ is the public host. https://cliffweng.github.io/founders-interview-guide/ redirects there. No `CNAME` in this repo. `cliffweng.com` stays with the sibling guides.
 - **Languages**: English and Traditional Chinese (ZH-TW). Toggle links the same filename across `/` and `/zh/`. Interview terms and Mermaid diagrams stay in English.
 - **Non-goals for v1**: full startup ops playbook (a separate startup guide owns that), legal deep dives, quizzes, auth, progress backend.
 
@@ -83,7 +83,7 @@ Just the Docs is configured via `_config.yml` (remote theme). After this lands o
 2. **Build and deployment → Source**: **Deploy from a branch**.
 3. Branch: `main` / folder: `/ (root)`.
 4. Save. The first build often takes a few minutes.
-5. Site publishes to https://cliffweng.github.io/founders-interview-guide/
+5. Site publishes to https://cliffweng.github.io/founders-interview-guide/, which redirects to https://cliffweng.com/founders-interview-guide/.
 
 GitHub Pages allows `jekyll-remote-theme`, which is what `remote_theme` in `_config.yml` uses. Do not add a `CNAME` for `cliffweng.com`; that host is already used for sibling guides. The expected public path on that host is https://cliffweng.com/founders-interview-guide/.
 
